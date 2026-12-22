@@ -1,0 +1,54 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# ML model files
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+*.safetensors
+*.bin
+*.pkl
+*.pickle
+
+# FAISS indexes
+*.faiss
+*.index
+
+# Uploaded documents
+data/uploaded_documents/*.pdf
+data/uploaded_documents/*.docx
+data/uploaded_documents/*.doc
+data/uploaded_documents/*.txt
+
+# Temporary files
+*.tmp
+*.temp
+"@ | Set-Content -Encoding UTF8 .gitignore
