@@ -1,7 +1,13 @@
+import os
 import requests
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 def generate_answer(context, question):
+
+    provider = os.getenv("LLM_PROVIDER", "groq")
 
     prompt = f"""
     You are DocuMind, a document question-answering assistant.
@@ -12,6 +18,8 @@ def generate_answer(context, question):
     If the answer is not available in the context,
     say: "The information is not available in the document."
 
+    Do not use outside knowledge.
+
     Context:
     {context}
 
@@ -21,32 +29,52 @@ def generate_answer(context, question):
     Answer:
     """
 
-    response = requests.post(
-        "http://localhost:11434/api/generate",
-        json={
-            "model": "qwen2.5:3b",
-            "prompt": prompt,
-            "stream": False
-        }
-    )
+    if provider == "groq":
 
-    return response.json()["response"]
+        api_key = os.getenv("GROQ_API_KEY")
 
+        if not api_key:
+            raise ValueError("GROQ_API_KEY is missing from .env")
 
-if __name__ == "__main__":
+        response = requests.post(
+            "https://api.groq.com/openai/v1/chat/completions",
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json"
+            },
+            json={
+                "model": "openai/gpt-oss-20b",
+                "messages": [
+                    {
+                        "role": "user",
+                        "content": prompt
+                    }
+                ],
+                "temperature": 0.2,
+                "max_tokens": 1024
+            },
+            timeout=60
+        )
 
-    context = """
-    Skills:
-    Python, Java, C++.
+        response.raise_for_status()
 
-    Projects:
-    Driver Drowsiness Detection using Python,
-    CNN, OpenCV and MediaPipe.
-    """
+        return response.json()["choices"][0]["message"]["content"]
 
-    question = "Which programming languages are mentioned?"
+    elif provider == "ollama":
 
-    answer = generate_answer(context, question)
+        response = requests.post(
+            "http://localhost:11434/api/generate",
+            json={
+                "model": "qwen2.5:3b",
+                "prompt": prompt,
+                "stream": False
+            },
+            timeout=120
+        )
 
-    print("\nQuestion:", question)
-    print("\nDocuMind Answer:", answer)
+        response.raise_for_status()
+
+        return response.json()["response"]
+
+    else:
+        raise ValueError(f"Unsupported LLM provider: {provider}")

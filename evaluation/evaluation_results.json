@@ -1,0 +1,1124 @@
+[
+    {
+        "id": "q01",
+        "question": "What is an algorithm?",
+        "expected_pages": [
+            89,
+            90
+        ],
+        "retrieved_pages": [
+            223,
+            90,
+            231,
+            23,
+            89,
+            225,
+            77
+        ],
+        "similarity_scores": [
+            0.6468706130981445,
+            0.6194913387298584,
+            0.5473847985267639,
+            0.5415905117988586,
+            0.4762915372848511,
+            0.47269922494888306,
+            0.4637250006198883
+        ],
+        "page_precision_at_k": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q02",
+        "question": "What does the Python len() function return when used on a string?",
+        "expected_pages": [
+            94
+        ],
+        "retrieved_pages": [
+            96,
+            101,
+            161,
+            48,
+            97,
+            57,
+            141,
+            94,
+            226,
+            95
+        ],
+        "similarity_scores": [
+            0.6057459115982056,
+            0.5548206567764282,
+            0.5389994382858276,
+            0.5354835987091064,
+            0.5232409834861755,
+            0.5179622173309326,
+            0.5049643516540527,
+            0.5048800706863403,
+            0.4970417618751526,
+            0.49683547019958496
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.125,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q03",
+        "question": "What is the index of the first character in a Python string?",
+        "expected_pages": [
+            93
+        ],
+        "retrieved_pages": [
+            96,
+            93,
+            99,
+            94,
+            100,
+            95,
+            116,
+            141
+        ],
+        "similarity_scores": [
+            0.6346654295921326,
+            0.6039234399795532,
+            0.5577488541603088,
+            0.5551599264144897,
+            0.5140362977981567,
+            0.5113161206245422,
+            0.5056068897247314,
+            0.5005387663841248
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q04",
+        "question": "What does the break statement do inside a loop?",
+        "expected_pages": [
+            88
+        ],
+        "retrieved_pages": [
+            88,
+            87,
+            85,
+            217,
+            218,
+            207,
+            216,
+            81,
+            220
+        ],
+        "similarity_scores": [
+            0.6571380496025085,
+            0.5012460947036743,
+            0.4993678331375122,
+            0.49660724401474,
+            0.4704970121383667,
+            0.4649507999420166,
+            0.4623231291770935,
+            0.4503781795501709,
+            0.4479694366455078
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q05",
+        "question": "What does a while loop do?",
+        "expected_pages": [
+            86,
+            87
+        ],
+        "retrieved_pages": [
+            87,
+            86,
+            88,
+            85,
+            218,
+            28,
+            217
+        ],
+        "similarity_scores": [
+            0.6290283799171448,
+            0.5973043441772461,
+            0.5847642421722412,
+            0.5442891120910645,
+            0.5075865387916565,
+            0.4804222583770752,
+            0.4788845479488373
+        ],
+        "page_precision_at_k": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q06",
+        "question": "What does the string method upper() do?",
+        "expected_pages": [
+            97,
+            98
+        ],
+        "retrieved_pages": [
+            97,
+            98,
+            115,
+            96,
+            93,
+            206,
+            226,
+            101,
+            26,
+            120
+        ],
+        "similarity_scores": [
+            0.6899426579475403,
+            0.552902340888977,
+            0.47887638211250305,
+            0.47708749771118164,
+            0.44861820340156555,
+            0.4434189200401306,
+            0.4265722334384918,
+            0.421146035194397,
+            0.4197216331958771,
+            0.4055944085121155
+        ],
+        "page_precision_at_k": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q07",
+        "question": "What value does the find() string method return when the searched substring is not found?",
+        "expected_pages": [
+            98
+        ],
+        "retrieved_pages": [
+            98,
+            96,
+            97,
+            101,
+            16,
+            93,
+            123
+        ],
+        "similarity_scores": [
+            0.6602218151092529,
+            0.6592456102371216,
+            0.6088013052940369,
+            0.5004409551620483,
+            0.44023919105529785,
+            0.40689170360565186,
+            0.4031086266040802
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q08",
+        "question": "What is a counter in programming, as described in the book?",
+        "expected_pages": [
+            97,
+            101
+        ],
+        "retrieved_pages": [
+            28,
+            85,
+            87,
+            86,
+            65,
+            122,
+            66,
+            69,
+            233
+        ],
+        "similarity_scores": [
+            0.5143245458602905,
+            0.4886210858821869,
+            0.4813010096549988,
+            0.4731404185295105,
+            0.4720016121864319,
+            0.4712306261062622,
+            0.45608583092689514,
+            0.45523762702941895,
+            0.4548528790473938
+        ],
+        "page_precision_at_k": 0.0,
+        "recall": 0.0,
+        "reciprocal_rank": 0,
+        "hit": 0,
+        "status": "MISS"
+    },
+    {
+        "id": "q09",
+        "question": "What does the expression fruit[-1] return for a non-empty string named fruit?",
+        "expected_pages": [
+            94
+        ],
+        "retrieved_pages": [
+            93,
+            96,
+            94,
+            95,
+            117,
+            99,
+            98
+        ],
+        "similarity_scores": [
+            0.6151810884475708,
+            0.5909706354141235,
+            0.5797727108001709,
+            0.5283483266830444,
+            0.44525718688964844,
+            0.4311644434928894,
+            0.42916983366012573
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q10",
+        "question": "What is an empty string?",
+        "expected_pages": [
+            96,
+            101
+        ],
+        "retrieved_pages": [
+            117,
+            96,
+            93,
+            104,
+            97,
+            111,
+            170,
+            29,
+            57
+        ],
+        "similarity_scores": [
+            0.46991461515426636,
+            0.46899259090423584,
+            0.4480954706668854,
+            0.44278860092163086,
+            0.4316626191139221,
+            0.43136775493621826,
+            0.40989261865615845,
+            0.40957629680633545,
+            0.4053298234939575
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 0.5,
+        "reciprocal_rank": 0.5,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q11",
+        "question": "Why should a while loop usually change one or more variables in its body?",
+        "expected_pages": [
+            87
+        ],
+        "retrieved_pages": [
+            86,
+            85,
+            218,
+            87,
+            226,
+            73,
+            43,
+            88
+        ],
+        "similarity_scores": [
+            0.5665951371192932,
+            0.553814709186554,
+            0.4927355647087097,
+            0.47348108887672424,
+            0.46005111932754517,
+            0.4549129009246826,
+            0.43324774503707886,
+            0.4210262894630432
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q12",
+        "question": "Why is it safer to compare floating-point estimates using a small difference threshold instead of exact equality?",
+        "expected_pages": [
+            89
+        ],
+        "retrieved_pages": [
+            89
+        ],
+        "similarity_scores": [
+            0.5074442625045776
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q13",
+        "question": "What is meant by the 'leap of faith' when understanding recursive programs?",
+        "expected_pages": [
+            79,
+            80
+        ],
+        "retrieved_pages": [
+            79,
+            66,
+            85,
+            28,
+            69,
+            88,
+            77,
+            43
+        ],
+        "similarity_scores": [
+            0.658075749874115,
+            0.4827219545841217,
+            0.428396999835968,
+            0.42627784609794617,
+            0.41864001750946045,
+            0.41825658082962036,
+            0.4182385206222534,
+            0.4109918177127838
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q14",
+        "question": "Why can factorial(1.5) recurse until Python raises a maximum recursion depth error?",
+        "expected_pages": [
+            80
+        ],
+        "retrieved_pages": [
+            80,
+            67,
+            81,
+            78,
+            79,
+            205
+        ],
+        "similarity_scores": [
+            0.7179120779037476,
+            0.6755862832069397,
+            0.6451499462127686,
+            0.6128654479980469,
+            0.575117826461792,
+            0.5405457019805908
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q15",
+        "question": "Why are strings described as immutable in Python?",
+        "expected_pages": [
+            96
+        ],
+        "retrieved_pages": [
+            96,
+            111,
+            101,
+            119,
+            29,
+            137,
+            118,
+            134,
+            130,
+            97
+        ],
+        "similarity_scores": [
+            0.563248872756958,
+            0.5526137948036194,
+            0.5522489547729492,
+            0.530292272567749,
+            0.5132162570953369,
+            0.5035045146942139,
+            0.49610185623168945,
+            0.48879167437553406,
+            0.4860720634460449,
+            0.4722614884376526
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q16",
+        "question": "How does a search pattern differ from a traversal pattern?",
+        "expected_pages": [
+            94,
+            97,
+            101
+        ],
+        "retrieved_pages": [
+            96,
+            98,
+            97,
+            227,
+            69,
+            107
+        ],
+        "similarity_scores": [
+            0.5371142625808716,
+            0.4495964050292969,
+            0.44841518998146057,
+            0.4300920367240906,
+            0.41145941615104675,
+            0.4080656170845032
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 0.3333333333333333,
+        "reciprocal_rank": 0.3333333333333333,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q17",
+        "question": "Why does Python evaluate the right-hand side of x = x + 1 before assigning the new value to x?",
+        "expected_pages": [
+            86
+        ],
+        "retrieved_pages": [
+            33,
+            86,
+            85,
+            74,
+            25,
+            174,
+            62
+        ],
+        "similarity_scores": [
+            0.5995155572891235,
+            0.5892043113708496,
+            0.55934739112854,
+            0.521780252456665,
+            0.4843556880950928,
+            0.48093587160110474,
+            0.47721242904663086
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q18",
+        "question": "What is the purpose of a guardian pattern in a function?",
+        "expected_pages": [
+            80,
+            81,
+            100
+        ],
+        "retrieved_pages": [
+            100
+        ],
+        "similarity_scores": [
+            0.4279584586620331
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q19",
+        "question": "Why can debugging by bisection be more efficient than checking every line one by one?",
+        "expected_pages": [
+            90
+        ],
+        "retrieved_pages": [
+            90,
+            233,
+            81,
+            215,
+            47,
+            133,
+            28,
+            155
+        ],
+        "similarity_scores": [
+            0.6113789081573486,
+            0.43205487728118896,
+            0.41565465927124023,
+            0.4095790982246399,
+            0.4093993008136749,
+            0.407356858253479,
+            0.40560296177864075,
+            0.4037167727947235
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q20",
+        "question": "Why does the slice s[0:5] exclude the character at index 5?",
+        "expected_pages": [
+            95
+        ],
+        "retrieved_pages": [
+            95,
+            101,
+            113,
+            112,
+            94,
+            98,
+            114,
+            96
+        ],
+        "similarity_scores": [
+            0.6484428644180298,
+            0.504535973072052,
+            0.48430007696151733,
+            0.4545013904571533,
+            0.4400089383125305,
+            0.4357343316078186,
+            0.42732295393943787,
+            0.42508459091186523
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q21",
+        "question": "Write the Python expression used in the book to calculate a better Newton's method estimate of the square root of a, given the current estimate x.",
+        "expected_pages": [
+            88,
+            89
+        ],
+        "retrieved_pages": [
+            88,
+            91,
+            89,
+            46,
+            16
+        ],
+        "similarity_scores": [
+            0.6472294330596924,
+            0.49924010038375854,
+            0.47889208793640137,
+            0.42643702030181885,
+            0.4095107316970825
+        ],
+        "page_precision_at_k": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q22",
+        "question": "In the book's factorial example, what is the base case and what value does it return?",
+        "expected_pages": [
+            78,
+            80
+        ],
+        "retrieved_pages": [
+            78,
+            80,
+            82,
+            81,
+            205,
+            79,
+            77
+        ],
+        "similarity_scores": [
+            0.6103649139404297,
+            0.5726585984230042,
+            0.5623272657394409,
+            0.5433518886566162,
+            0.5360889434814453,
+            0.47667229175567627,
+            0.45972776412963867
+        ],
+        "page_precision_at_k": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q23",
+        "question": "What does isinstance(n, int) check in the factorial example?",
+        "expected_pages": [
+            80
+        ],
+        "retrieved_pages": [
+            80,
+            78,
+            205,
+            79,
+            87,
+            81
+        ],
+        "similarity_scores": [
+            0.6340360641479492,
+            0.6131842136383057,
+            0.5214067697525024,
+            0.5122009515762329,
+            0.497153103351593,
+            0.4843705892562866
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q24",
+        "question": "What does the Python expression 'banana'[1] evaluate to, and why?",
+        "expected_pages": [
+            93
+        ],
+        "retrieved_pages": [
+            93,
+            94,
+            99,
+            117,
+            96,
+            95,
+            97,
+            118
+        ],
+        "similarity_scores": [
+            0.5787662267684937,
+            0.5518907308578491,
+            0.5458823442459106,
+            0.4971461296081543,
+            0.4953857660293579,
+            0.48419901728630066,
+            0.47429150342941284,
+            0.47200796008110046
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q25",
+        "question": "How can Python obtain the last character of a string named fruit using a positive index?",
+        "expected_pages": [
+            94
+        ],
+        "retrieved_pages": [
+            94,
+            93,
+            99,
+            95,
+            96,
+            98
+        ],
+        "similarity_scores": [
+            0.7483828067779541,
+            0.6974887847900391,
+            0.6220623254776001,
+            0.581514835357666,
+            0.5606082081794739,
+            0.5321345329284668
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q26",
+        "question": "What does the slice expression fruit[3:] return when fruit is 'banana'?",
+        "expected_pages": [
+            95,
+            96
+        ],
+        "retrieved_pages": [
+            95,
+            93,
+            96,
+            101,
+            94,
+            113,
+            99
+        ],
+        "similarity_scores": [
+            0.7397611141204834,
+            0.581658124923706,
+            0.5193542242050171,
+            0.5094164609909058,
+            0.4998646676540375,
+            0.44075721502304077,
+            0.4295417070388794
+        ],
+        "page_precision_at_k": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q27",
+        "question": "What is the purpose of the second argument in word.find('na', 3)?",
+        "expected_pages": [
+            98
+        ],
+        "retrieved_pages": [
+            98,
+            97,
+            96,
+            101,
+            107
+        ],
+        "similarity_scores": [
+            0.6926445364952087,
+            0.5748521089553833,
+            0.5250754356384277,
+            0.44423314929008484,
+            0.4170096516609192
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q28",
+        "question": "How does the book's is_divisible(x, y) function determine whether x is divisible by y?",
+        "expected_pages": [
+            77
+        ],
+        "retrieved_pages": [
+            77,
+            213,
+            76,
+            205,
+            83,
+            69,
+            139,
+            79
+        ],
+        "similarity_scores": [
+            0.6910810470581055,
+            0.45744723081588745,
+            0.44441038370132446,
+            0.4177876114845276,
+            0.4177776575088501,
+            0.410927414894104,
+            0.4070693254470825,
+            0.4058105945587158
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q29",
+        "question": "In the sequence function example, what update is applied when n is even and what update is applied when n is odd?",
+        "expected_pages": [
+            87
+        ],
+        "retrieved_pages": [
+            87,
+            63,
+            65,
+            207
+        ],
+        "similarity_scores": [
+            0.5984583497047424,
+            0.4538370966911316,
+            0.4356398582458496,
+            0.42489543557167053
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q30",
+        "question": "What is the one-line Python slice idiom shown for reversing a string?",
+        "expected_pages": [
+            102
+        ],
+        "retrieved_pages": [
+            95,
+            102,
+            100,
+            99,
+            101,
+            120,
+            138,
+            83,
+            94
+        ],
+        "similarity_scores": [
+            0.562757134437561,
+            0.5415695309638977,
+            0.5213712453842163,
+            0.5120717883110046,
+            0.501771867275238,
+            0.48577266931533813,
+            0.4811670184135437,
+            0.47778865694999695,
+            0.4713817834854126
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q31",
+        "question": "Explain how the book combines a while loop and a break statement to keep accepting user input until the user types 'done'.",
+        "expected_pages": [
+            88
+        ],
+        "retrieved_pages": [
+            88,
+            87,
+            217,
+            85,
+            28,
+            218,
+            216,
+            86,
+            67
+        ],
+        "similarity_scores": [
+            0.6641737222671509,
+            0.552301824092865,
+            0.5047696232795715,
+            0.49843984842300415,
+            0.47904419898986816,
+            0.4657555818557739,
+            0.4513172507286072,
+            0.44201722741127014,
+            0.43890267610549927
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q32",
+        "question": "Describe how the book's factorial function uses recursion and guardian checks to handle invalid inputs and calculate valid factorials.",
+        "expected_pages": [
+            78,
+            80,
+            81
+        ],
+        "retrieved_pages": [
+            78,
+            80,
+            205,
+            81,
+            79,
+            82
+        ],
+        "similarity_scores": [
+            0.6586170792579651,
+            0.6370781660079956,
+            0.6248658895492554,
+            0.6019929647445679,
+            0.5951869487762451,
+            0.5491183996200562
+        ],
+        "page_precision_at_k": 0.3,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q33",
+        "question": "Compare the book's custom find(word, letter) function with the string find() method.",
+        "expected_pages": [
+            96,
+            97,
+            98
+        ],
+        "retrieved_pages": [
+            147,
+            98,
+            96,
+            152,
+            123,
+            97,
+            151
+        ],
+        "similarity_scores": [
+            0.5761133432388306,
+            0.5573816299438477,
+            0.5570812225341797,
+            0.5253050327301025,
+            0.5248411893844604,
+            0.5204935669898987,
+            0.49576708674430847
+        ],
+        "page_precision_at_k": 0.3,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q34",
+        "question": "Explain how a string traversal can be implemented with a while loop and with a for loop.",
+        "expected_pages": [
+            94,
+            95
+        ],
+        "retrieved_pages": [
+            96,
+            94,
+            97,
+            101,
+            88,
+            16,
+            226,
+            113,
+            93
+        ],
+        "similarity_scores": [
+            0.5415446758270264,
+            0.5414444208145142,
+            0.5288628339767456,
+            0.5122451186180115,
+            0.50357586145401,
+            0.5013999342918396,
+            0.4997348189353943,
+            0.49934664368629456,
+            0.4988876283168793
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 0.5,
+        "reciprocal_rank": 0.5,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q35",
+        "question": "How does the book recommend debugging a function by checking its inputs, its return value, and how the result is used?",
+        "expected_pages": [
+            81,
+            82
+        ],
+        "retrieved_pages": [
+            47,
+            58,
+            90,
+            46,
+            81,
+            48,
+            218
+        ],
+        "similarity_scores": [
+            0.6293227672576904,
+            0.5562192797660828,
+            0.5490696430206299,
+            0.5432839393615723,
+            0.5323277711868286,
+            0.5299329161643982,
+            0.5277971625328064
+        ],
+        "page_precision_at_k": 0.1,
+        "recall": 0.5,
+        "reciprocal_rank": 0.2,
+        "hit": 1,
+        "status": "PASS"
+    },
+    {
+        "id": "q36",
+        "question": "What is the capital city of France?",
+        "expected_pages": [],
+        "retrieved_pages": [],
+        "similarity_scores": [],
+        "false_positive": false,
+        "status": "CORRECT ABSTENTION"
+    },
+    {
+        "id": "q37",
+        "question": "What was the final score of the most recent FIFA World Cup final?",
+        "expected_pages": [],
+        "retrieved_pages": [],
+        "similarity_scores": [],
+        "false_positive": false,
+        "status": "CORRECT ABSTENTION"
+    },
+    {
+        "id": "q38",
+        "question": "What is the current population of India in 2026?",
+        "expected_pages": [],
+        "retrieved_pages": [],
+        "similarity_scores": [],
+        "false_positive": false,
+        "status": "CORRECT ABSTENTION"
+    },
+    {
+        "id": "q39",
+        "question": "What is the weather forecast for Lonavala tomorrow?",
+        "expected_pages": [],
+        "retrieved_pages": [],
+        "similarity_scores": [],
+        "false_positive": false,
+        "status": "CORRECT ABSTENTION"
+    },
+    {
+        "id": "q40",
+        "question": "Who is the current CEO of Microsoft?",
+        "expected_pages": [],
+        "retrieved_pages": [],
+        "similarity_scores": [],
+        "false_positive": false,
+        "status": "CORRECT ABSTENTION"
+    }
+]

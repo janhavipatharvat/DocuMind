@@ -1,0 +1,411 @@
+[
+  {
+    "id": "q01",
+    "question": "What is an algorithm?",
+    "expected_answer": "An algorithm is a mechanical, general process for solving a category of problems, where each step follows from the previous one according to simple rules.",
+    "relevant_pages": [
+      89,
+      90
+    ],
+    "answerable": true,
+    "category": "basic"
+  },
+  {
+    "id": "q02",
+    "question": "What does the Python len() function return when used on a string?",
+    "expected_answer": "It returns the number of characters in the string.",
+    "relevant_pages": [
+      94
+    ],
+    "answerable": true,
+    "category": "basic"
+  },
+  {
+    "id": "q03",
+    "question": "What is the index of the first character in a Python string?",
+    "expected_answer": "The first character has index 0 because Python string indexing starts at zero.",
+    "relevant_pages": [
+      93
+    ],
+    "answerable": true,
+    "category": "basic"
+  },
+  {
+    "id": "q04",
+    "question": "What does the break statement do inside a loop?",
+    "expected_answer": "It immediately exits the loop, allowing execution to continue after the loop.",
+    "relevant_pages": [
+      88
+    ],
+    "answerable": true,
+    "category": "basic"
+  },
+  {
+    "id": "q05",
+    "question": "What does a while loop do?",
+    "expected_answer": "It repeatedly executes its body while its condition is true, and exits when the condition becomes false.",
+    "relevant_pages": [
+      86,
+      87
+    ],
+    "answerable": true,
+    "category": "basic"
+  },
+  {
+    "id": "q06",
+    "question": "What does the string method upper() do?",
+    "expected_answer": "It returns a new string with all letters converted to uppercase.",
+    "relevant_pages": [
+      97,
+      98
+    ],
+    "answerable": true,
+    "category": "basic"
+  },
+  {
+    "id": "q07",
+    "question": "What value does the find() string method return when the searched substring is not found?",
+    "expected_answer": "It returns -1 when the substring is not found.",
+    "relevant_pages": [
+      98
+    ],
+    "answerable": true,
+    "category": "basic"
+  },
+  {
+    "id": "q08",
+    "question": "What is a counter in programming, as described in the book?",
+    "expected_answer": "A counter is a variable used to count occurrences, usually initialized to zero and incremented when the event being counted occurs.",
+    "relevant_pages": [
+      97,
+      101
+    ],
+    "answerable": true,
+    "category": "basic"
+  },
+  {
+    "id": "q09",
+    "question": "What does the expression fruit[-1] return for a non-empty string named fruit?",
+    "expected_answer": "It returns the last character of the string.",
+    "relevant_pages": [
+      94
+    ],
+    "answerable": true,
+    "category": "basic"
+  },
+  {
+    "id": "q10",
+    "question": "What is an empty string?",
+    "expected_answer": "An empty string contains no characters, has length zero, and is represented by two quotation marks.",
+    "relevant_pages": [
+      96,
+      101
+    ],
+    "answerable": true,
+    "category": "basic"
+  },
+  {
+    "id": "q11",
+    "question": "Why should a while loop usually change one or more variables in its body?",
+    "expected_answer": "The update should eventually make the loop condition false so the loop terminates; otherwise, the loop may run forever.",
+    "relevant_pages": [
+      87
+    ],
+    "answerable": true,
+    "category": "conceptual"
+  },
+  {
+    "id": "q12",
+    "question": "Why is it safer to compare floating-point estimates using a small difference threshold instead of exact equality?",
+    "expected_answer": "Floating-point values are approximate, and many rational or irrational numbers cannot be represented exactly. Checking whether the absolute difference is below a small epsilon is safer than testing exact equality.",
+    "relevant_pages": [
+      89
+    ],
+    "answerable": true,
+    "category": "conceptual"
+  },
+  {
+    "id": "q13",
+    "question": "What is meant by the 'leap of faith' when understanding recursive programs?",
+    "expected_answer": "Instead of tracing every recursive call, assume the recursive call correctly returns the result for a smaller input, then reason whether that result can be used to solve the current problem.",
+    "relevant_pages": [
+      79,
+      80
+    ],
+    "answerable": true,
+    "category": "conceptual"
+  },
+  {
+    "id": "q14",
+    "question": "Why can factorial(1.5) recurse until Python raises a maximum recursion depth error?",
+    "expected_answer": "The recursive calls subtract one each time, producing values such as 0.5 and -0.5 rather than reaching the base case n == 0. The recursion therefore does not terminate.",
+    "relevant_pages": [
+      80
+    ],
+    "answerable": true,
+    "category": "conceptual"
+  },
+  {
+    "id": "q15",
+    "question": "Why are strings described as immutable in Python?",
+    "expected_answer": "A string cannot be modified in place by assigning to one of its character positions. To change its contents, a new string must be created.",
+    "relevant_pages": [
+      96
+    ],
+    "answerable": true,
+    "category": "conceptual"
+  },
+  {
+    "id": "q16",
+    "question": "How does a search pattern differ from a traversal pattern?",
+    "expected_answer": "A traversal processes sequence items in turn, while a search is a traversal that stops when it finds the item or condition it is looking for.",
+    "relevant_pages": [
+      94,
+      97,
+      101
+    ],
+    "answerable": true,
+    "category": "conceptual"
+  },
+  {
+    "id": "q17",
+    "question": "Why does Python evaluate the right-hand side of x = x + 1 before assigning the new value to x?",
+    "expected_answer": "The current value of x must be read and incremented before the result can be assigned. If x has not been initialized, Python raises a NameError because there is no current value to read.",
+    "relevant_pages": [
+      86
+    ],
+    "answerable": true,
+    "category": "conceptual"
+  },
+  {
+    "id": "q18",
+    "question": "What is the purpose of a guardian pattern in a function?",
+    "expected_answer": "A guardian uses conditional checks to detect and handle inputs or circumstances that could cause errors before the main logic runs.",
+    "relevant_pages": [
+      80,
+      81,
+      100
+    ],
+    "answerable": true,
+    "category": "conceptual"
+  },
+  {
+    "id": "q19",
+    "question": "Why can debugging by bisection be more efficient than checking every line one by one?",
+    "expected_answer": "It divides the program or suspected problem area into halves, helping narrow down where the error is instead of checking every line sequentially.",
+    "relevant_pages": [
+      90
+    ],
+    "answerable": true,
+    "category": "conceptual"
+  },
+  {
+    "id": "q20",
+    "question": "Why does the slice s[0:5] exclude the character at index 5?",
+    "expected_answer": "Python slices include the starting index but exclude the ending index, so s[0:5] selects indices 0 through 4.",
+    "relevant_pages": [
+      95
+    ],
+    "answerable": true,
+    "category": "conceptual"
+  },
+  {
+    "id": "q21",
+    "question": "Write the Python expression used in the book to calculate a better Newton's method estimate of the square root of a, given the current estimate x.",
+    "expected_answer": "y = (x + a/x) / 2",
+    "relevant_pages": [
+      88,
+      89
+    ],
+    "answerable": true,
+    "category": "technical"
+  },
+  {
+    "id": "q22",
+    "question": "In the book's factorial example, what is the base case and what value does it return?",
+    "expected_answer": "The base case is n == 0, and it returns 1.",
+    "relevant_pages": [
+      78,
+      80
+    ],
+    "answerable": true,
+    "category": "technical"
+  },
+  {
+    "id": "q23",
+    "question": "What does isinstance(n, int) check in the factorial example?",
+    "expected_answer": "It checks whether n is an integer. The function uses this check to reject non-integer inputs before continuing with recursion.",
+    "relevant_pages": [
+      80
+    ],
+    "answerable": true,
+    "category": "technical"
+  },
+  {
+    "id": "q24",
+    "question": "What does the Python expression 'banana'[1] evaluate to, and why?",
+    "expected_answer": "It evaluates to 'a' because string indexing starts at zero, making the character at index 1 the second character.",
+    "relevant_pages": [
+      93
+    ],
+    "answerable": true,
+    "category": "technical"
+  },
+  {
+    "id": "q25",
+    "question": "How can Python obtain the last character of a string named fruit using a positive index?",
+    "expected_answer": "Use fruit[len(fruit) - 1].",
+    "relevant_pages": [
+      94
+    ],
+    "answerable": true,
+    "category": "technical"
+  },
+  {
+    "id": "q26",
+    "question": "What does the slice expression fruit[3:] return when fruit is 'banana'?",
+    "expected_answer": "It returns 'ana', because the slice starts at index 3 and continues to the end of the string.",
+    "relevant_pages": [
+      95,
+      96
+    ],
+    "answerable": true,
+    "category": "technical"
+  },
+  {
+    "id": "q27",
+    "question": "What is the purpose of the second argument in word.find('na', 3)?",
+    "expected_answer": "The second argument specifies the starting index for the search. In this example, the search for 'na' starts at index 3.",
+    "relevant_pages": [
+      98
+    ],
+    "answerable": true,
+    "category": "technical"
+  },
+  {
+    "id": "q28",
+    "question": "How does the book's is_divisible(x, y) function determine whether x is divisible by y?",
+    "expected_answer": "It returns the boolean result of x % y == 0. If the remainder is zero, x is divisible by y.",
+    "relevant_pages": [
+      77
+    ],
+    "answerable": true,
+    "category": "technical"
+  },
+  {
+    "id": "q29",
+    "question": "In the sequence function example, what update is applied when n is even and what update is applied when n is odd?",
+    "expected_answer": "If n is even, n is divided by 2. If n is odd, n is replaced with 3*n + 1.",
+    "relevant_pages": [
+      87
+    ],
+    "answerable": true,
+    "category": "technical"
+  },
+  {
+    "id": "q30",
+    "question": "What is the one-line Python slice idiom shown for reversing a string?",
+    "expected_answer": "Use s[::-1] to produce the string in reverse order.",
+    "relevant_pages": [
+      102
+    ],
+    "answerable": true,
+    "category": "technical"
+  },
+  {
+    "id": "q31",
+    "question": "Explain how the book combines a while loop and a break statement to keep accepting user input until the user types 'done'.",
+    "expected_answer": "The program uses while True to keep looping, reads a line with input(), and checks whether the line equals 'done'. If it does, break exits the loop; otherwise, the program prints the line and repeats.",
+    "relevant_pages": [
+      88
+    ],
+    "answerable": true,
+    "category": "multi_section"
+  },
+  {
+    "id": "q32",
+    "question": "Describe how the book's factorial function uses recursion and guardian checks to handle invalid inputs and calculate valid factorials.",
+    "expected_answer": "It first checks whether the input is an integer and whether it is negative, returning None with an error message for invalid inputs. For n == 0 it returns 1. Otherwise, it returns n multiplied by factorial(n-1), reducing the input until the base case is reached.",
+    "relevant_pages": [
+      78,
+      80,
+      81
+    ],
+    "answerable": true,
+    "category": "multi_section"
+  },
+  {
+    "id": "q33",
+    "question": "Compare the book's custom find(word, letter) function with the string find() method.",
+    "expected_answer": "The custom function searches for a character by traversing the string and returns its index or -1. The string method is more general: it can search for substrings and supports optional start and end indices.",
+    "relevant_pages": [
+      96,
+      97,
+      98
+    ],
+    "answerable": true,
+    "category": "multi_section"
+  },
+  {
+    "id": "q34",
+    "question": "Explain how a string traversal can be implemented with a while loop and with a for loop.",
+    "expected_answer": "With a while loop, initialize an index at zero, continue while it is less than len(string), access the character at that index, and increment the index. With a for loop, iterate directly over the string, receiving each character in turn.",
+    "relevant_pages": [
+      94,
+      95
+    ],
+    "answerable": true,
+    "category": "multi_section"
+  },
+  {
+    "id": "q35",
+    "question": "How does the book recommend debugging a function by checking its inputs, its return value, and how the result is used?",
+    "expected_answer": "First inspect the arguments and their types to check preconditions. If they are valid, inspect the value returned by the function, for example with print statements and hand checks. Finally, verify that the calling code uses the return value correctly.",
+    "relevant_pages": [
+      81,
+      82
+    ],
+    "answerable": true,
+    "category": "multi_section"
+  },
+  {
+    "id": "q36",
+    "question": "What is the capital city of France?",
+    "expected_answer": "",
+    "relevant_pages": [],
+    "answerable": false,
+    "category": "unanswerable"
+  },
+  {
+    "id": "q37",
+    "question": "What was the final score of the most recent FIFA World Cup final?",
+    "expected_answer": "",
+    "relevant_pages": [],
+    "answerable": false,
+    "category": "unanswerable"
+  },
+  {
+    "id": "q38",
+    "question": "What is the current population of India in 2026?",
+    "expected_answer": "",
+    "relevant_pages": [],
+    "answerable": false,
+    "category": "unanswerable"
+  },
+  {
+    "id": "q39",
+    "question": "What is the weather forecast for Lonavala tomorrow?",
+    "expected_answer": "",
+    "relevant_pages": [],
+    "answerable": false,
+    "category": "unanswerable"
+  },
+  {
+    "id": "q40",
+    "question": "Who is the current CEO of Microsoft?",
+    "expected_answer": "",
+    "relevant_pages": [],
+    "answerable": false,
+    "category": "unanswerable"
+  }
+]

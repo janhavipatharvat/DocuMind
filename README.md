@@ -1,45 +1,52 @@
-# DocuMind 📚
+# 📚 DocuMind
 
-**AI-Powered Document Question Answering System using Retrieval-Augmented Generation (RAG)**
+**AI-Powered PDF Question Answering System using Retrieval-Augmented Generation (RAG)**
 
-DocuMind is a Python-based application that allows users to ask questions about PDF documents and receive AI-generated answers based on the document's content.
+DocuMind is a Python-based application that allows users to upload PDF documents, ask questions about their content, and receive AI-generated answers grounded in the document.
 
-It uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from documents before passing the context to a locally running Large Language Model (LLM).
+It implements a Retrieval-Augmented Generation (RAG) pipeline using Sentence Transformers for semantic embeddings, FAISS for vector similarity search, and Groq-powered LLM integration for answer generation.
 
 ## 🚀 Features
 
-- **PDF Text Extraction:** Extracts text from PDF documents using PyPDF.
-- **Text Chunking:** Splits extracted content into smaller, overlapping chunks.
-- **Semantic Embeddings:** Converts text into numerical vectors using Sentence Transformers.
-- **Vector Search:** Uses FAISS to retrieve relevant document sections.
-- **Local LLM Integration:** Generates answers using Qwen 2.5 (3B) through Ollama.
-- **Page-Level References:** Displays the document page numbers associated with retrieved information.
-- **Context-Grounded Answers:** Designed to answer using retrieved document content and indicate when information is unavailable.
+- **PDF Upload:** Upload PDF documents through an interactive Streamlit interface.
+- **Text Extraction:** Extracts text while preserving document page numbers using PyPDF.
+- **Text Chunking:** Divides extracted text into smaller overlapping chunks.
+- **Semantic Embeddings:** Converts text into numerical representations using Sentence Transformers.
+- **Vector Search:** Uses FAISS for efficient similarity-based retrieval.
+- **LLM Integration:** Generates context-grounded answers using the Groq API.
+- **Source References:** Displays relevant PDF page numbers with generated answers.
+- **Similarity Threshold:** Filters out irrelevant retrieved content using a configurable similarity threshold.
+- **Hallucination Control:** Returns an appropriate response when the requested information is not available in the document.
+- **Evaluation Harness:** Evaluates retrieval performance using a dataset of 40 questions.
 
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | Python | Core programming language |
+| Streamlit | Interactive application interface |
 | PyPDF | PDF text extraction |
-| Sentence Transformers | Text embeddings |
+| Sentence Transformers | Semantic embedding generation |
+| all-MiniLM-L6-v2 | Embedding model |
 | FAISS | Vector similarity search |
 | NumPy | Numerical operations |
-| Ollama | Local LLM execution |
-| Qwen 2.5 (3B) | Answer generation |
+| Groq API | LLM-powered answer generation |
+| python-dotenv | Environment variable management |
 
-## 🏗️ Project Architecture
+## 🏗️ System Architecture
 
-DocuMind follows a Retrieval-Augmented Generation workflow:
+DocuMind follows a Retrieval-Augmented Generation workflow.
 
-1. **Document Input:** A user provides a PDF document.
-2. **Text Extraction:** Text is extracted from the PDF while preserving page numbers.
-3. **Text Chunking:** Extracted text is divided into smaller chunks with overlapping content.
-4. **Embedding Generation:** Sentence Transformers converts chunks into vector embeddings.
-5. **Vector Storage:** FAISS stores the embeddings for similarity-based retrieval.
-6. **Question Processing:** The user's question is converted into an embedding.
-7. **Context Retrieval:** FAISS retrieves the most relevant document chunks.
-8. **Answer Generation:** Retrieved context is passed to Qwen 2.5 through Ollama to generate an answer.
+1. **Document Upload:** The user uploads a PDF document.
+2. **Text Extraction:** Text is extracted from each PDF page while preserving page numbers.
+3. **Text Chunking:** Extracted text is divided into smaller overlapping chunks.
+4. **Embedding Generation:** Sentence Transformers converts each chunk into a vector embedding.
+5. **Vector Indexing:** FAISS creates an index to support similarity-based retrieval.
+6. **Question Embedding:** The user's question is converted into an embedding using the same model.
+7. **Similarity Search:** FAISS retrieves the most relevant document chunks.
+8. **Threshold Filtering:** Retrieved chunks below the configured similarity threshold are rejected.
+9. **Answer Generation:** Relevant context is passed to the LLM to generate an answer.
+10. **Source Display:** The application displays the PDF page numbers associated with the retrieved information.
 
 ## 📂 Project Structure
 
@@ -57,8 +64,16 @@ DocuMind/
 │   ├── rag_pipeline.py
 │   └── text_chunker.py
 │
-├── .gitignore
+├── evaluation/
+│   ├── test_dataset.json
+│   ├── run_evaluation.py
+│   ├── diagnose_retrieval.py
+│   ├── evaluation_results.json
+│   └── README.md
+│
+├── app.py
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
@@ -68,7 +83,7 @@ DocuMind/
 
 - Python 3.13
 - Git
-- Ollama
+- Groq API key
 
 ### 1. Clone the Repository
 
@@ -95,60 +110,101 @@ Activate it on Windows:
 pip install -r requirements.txt
 ```
 
-### 4. Set Up Ollama
+### 4. Configure Environment Variables
 
-Install Ollama and download the Qwen 2.5 model:
+Create a `.env` file in the project root directory.
+
+Add the following:
+
+```env
+GROQ_API_KEY=your_groq_api_key
+LLM_PROVIDER=groq
+```
+
+Replace `your_groq_api_key` with your own API key.
+
+**Important:** Never upload your `.env` file or expose your API key on GitHub.
+
+### 5. Run the Application
 
 ```bash
-ollama pull qwen2.5:3b
+streamlit run app.py
 ```
 
-Make sure the Ollama service is running.
+Open the local URL displayed in your terminal to access DocuMind.
 
-### 5. Add a PDF Document
+## 📊 Evaluation
 
-Place your PDF inside:
+DocuMind includes an evaluation harness to measure retrieval performance using a dataset of **40 questions**.
 
-```text
-data/uploaded_documents/
-```
+The dataset contains:
 
-### 6. Run DocuMind
+- 10 basic understanding questions
+- 10 conceptual questions
+- 10 technical questions
+- 5 multi-section questions
+- 5 unanswerable questions
 
-From the project root directory, execute:
+### Evaluation Results
+
+| Metric | Result |
+|---|---:|
+| Total Questions | 40 |
+| Answerable Questions | 35 |
+| Unanswerable Questions | 5 |
+| Hit Rate | 97.14% |
+| Recall | 87.62% |
+| MRR | 0.7640 |
+| Page Precision@10 (fixed denominator) | 0.1257 |
+| Correctly Rejected Unanswerable Questions | 5/5 |
+
+**Evaluation observations:**
+
+- Relevant information was retrieved for 34 out of 35 answerable questions.
+- All 5 unanswerable questions were correctly rejected.
+- One answerable question remained a retrieval miss.
+
+These results are from the current evaluation dataset and are not a guarantee of performance on every PDF document.
+
+### Run the Evaluation
+
+From the project root directory:
 
 ```bash
-python -m src.rag_pipeline
+python -m evaluation.run_evaluation
 ```
 
-Start asking questions about your document!
+## 🔍 Retrieval Configuration
 
-Type `exit` to stop the application.
+The current RAG pipeline uses:
+
+| Parameter | Value |
+|---|---:|
+| Embedding Model | all-MiniLM-L6-v2 |
+| Chunk Size | 800 characters |
+| Chunk Overlap | 150 characters |
+| Retrieval Top K | 5 |
+| Similarity Threshold | 0.40 |
+
+The similarity threshold filters out retrieved chunks that are not sufficiently relevant to the question.
 
 ## 🔮 Future Improvements
 
-- Interactive user interface using Streamlit.
-- Support for additional document formats.
-- Improved retrieval accuracy and relevance.
-- Comprehensive RAG evaluation using a question-answer test dataset.
-- Better source attribution and answer verification.
-- OCR support for scanned PDF documents.
-
-## ⚠️ Current Limitations
-
-- Currently supports text-based PDF extraction.
-- Scanned PDFs requiring OCR are not supported yet.
-- Retrieval uses basic FAISS similarity search.
-- Answer quality depends on the relevance of retrieved document chunks.
-- The application currently runs locally through the command line.
+- Support for multiple document formats.
+- Improved retrieval and ranking strategies.
+- More comprehensive evaluation datasets.
+- Deployment for public access.
+- Improved document processing for scanned PDFs.
 
 ## 👩‍💻 Author
 
 **Janhavi Patharvat**
 
+Computer Engineering Student | AI/ML Enthusiast
+
 - GitHub: [janhavipatharvat](https://github.com/janhavipatharvat)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/janhavi-patharvat-36a5b0374/)
+- LinkedIn: [Janhavi Patharvat](https://www.linkedin.com/in/janhavi-patharvat-36a5b0374/)
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
+⭐ If you find this project useful, consider giving it a star!

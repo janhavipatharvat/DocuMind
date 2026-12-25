@@ -3,3 +3,5 @@ faiss-cpu==1.16.1
 pypdf==7.4.2
 requests==2.34.2
 numpy==2.5.5
+streamlitpython-dotenv
+python-dotenv
